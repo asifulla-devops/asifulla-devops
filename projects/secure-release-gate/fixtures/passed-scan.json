@@ -1,0 +1,1 @@
+{"SchemaVersion":2,"ArtifactName":"demo-image","Results":[{"Target":"demo-app","Vulnerabilities":[{"VulnerabilityID":"DEMO-LOW-1","PkgName":"demo-package","Severity":"LOW"}]}]}
