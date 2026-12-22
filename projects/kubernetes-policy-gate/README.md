@@ -1,4 +1,4 @@
-# Kubernetes Deployment Policy Gate
+# ☸️ Kubernetes Deployment Policy Gate
 
 An offline, testable example of enforcing production-readiness guardrails before deployment. The inputs are original synthetic Kubernetes Deployment manifests, not employer workloads.
 
@@ -15,14 +15,18 @@ python3 policy.py fixtures/deployment.json
 
 ## Delivery design
 
+![kubernetes policy gate architecture with visual symbols and implementation legend](architecture.svg)
+
+### Flowchart
+
 ```mermaid
 flowchart LR
-  A[Pull request] --> B[Schema validation]
-  B --> C[Offline policy gate]
-  C --> D[Image scan and SBOM]
-  D --> E[GitOps PR]
-  E --> F[Argo CD sync to staging]
-  F --> G[Approved prod rollout]
+  A["🔀 Pull request"] --> B["📄 Schema validation"]
+  B --> C["🛡️ Offline policy gate"]
+  C --> D["🔍 Image scan and SBOM"]
+  D --> E["🔀 GitOps PR"]
+  E --> F["🚀 Argo CD sync to staging"]
+  F --> G["✅ Approved prod rollout"]
 ```
 
 The policy gate is implemented and unit-tested locally. The diagram depicts the intended pipeline architecture; image scanning, an actual EKS/AKS cluster, Argo CD sync, and production deployments are not executed here. The demo image is a placeholder and the sample only passes this educational policy, not full Kubernetes validation.
