@@ -16,7 +16,7 @@ I build and operate secure, reliable cloud infrastructure across AWS, Azure and 
 | Project | What it demonstrates | Architecture |
 | --- | --- | --- |
 | ☁️ [Cloud Vulnerability Remediation](projects/cloud-vulnerability-remediation/) | Risk-based SLA triage, deduplication, controlled patch rollout and evidence | [Diagram](projects/cloud-vulnerability-remediation/architecture.svg) |
-| ☸️ [Kubernetes Deployment Policy Gate](projects/kubernetes-policy-gate/) | Security context, production-readiness guardrails and negative tests | [Diagram](projects/kubernetes-policy-gate/architecture.svg) |
+| ☸️ [Kubernetes Deployment Policy Gate](projects/kubernetes-policy-gate/) | Security context, production-readiness guardrails and negative tests | [AWS EKS](projects/kubernetes-policy-gate/architecture.svg) · [Azure AKS](projects/kubernetes-policy-gate/architecture-azure.svg) |
 | 🔒 [Secure Release Gate](projects/secure-release-gate/) | Fail-closed scan result evaluation, severity policy and release pipeline design | [Diagram](projects/secure-release-gate/architecture.svg) |
 | 🤖 [Secure AI Tool Access Lab](projects/ai-tool-access-lab/) | Tenant isolation, read-only tool permissions, and MCP deployment architecture | [Diagram](projects/ai-tool-access-lab/architecture.svg) |
 
